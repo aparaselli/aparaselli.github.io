@@ -15,7 +15,7 @@ Before Brown, I completed my B.S. in Mathematics–Computer Science at UC San Di
 
 **Where Binding Begins: Atomic Feature Maps in Vision-Language Models**  
 **Athulith Paraselli\***, [Sixuan Chen\*](https://scholar.google.com/citations?user=kYcyBK4AAAAJ&hl=en), [Michael A. Lepori](https://lepori.xyz/), [Thomas Serre](https://thomas-serre.com/)  
-*ICLR 2027*
+*ICLR 2027* 
 [[Paper]](https://openreview.net/forum?id=6W54LGr4yM)
 
 **Slow to See, Slow to Suppress: Understanding the Effects of Modality in Context-Memory Conflicts**  
